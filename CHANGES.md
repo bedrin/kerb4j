@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented in this file.
 
+## 0.6.0
+
+### Dependencies
+
+- Updated the Spring Boot BOM from `4.1.1` to `4.2.0`, bringing Spring Framework `7.1.0`, Spring Security `7.2.0`, and Tomcat `11.0.27`.
+- Updated the Mockito test dependencies (`mockito-core` and `mockito-junit-jupiter`) from `5.24.0` to `5.25.0` and the Apache Directory LDAP codec used in tests from `2.1.8` to `2.1.9`.
+
+### Build and release
+
+- Updated the Maven Central publishing plugin from `0.11.0` to `0.12.0`.
+
 ## 0.5.2
 
 ### Bug fixes
